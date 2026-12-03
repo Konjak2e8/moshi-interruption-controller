@@ -1,5 +1,8 @@
 # Moshi Interruption Controller
 
+**Update @ 2026.12.3**: Moshi-IC achieves #7 on TurnBench Interruption Leaderboard! :tada:
+<img width="726" height="496" alt="25f4935a66f7ec453c4535d847beb026" src="https://github.com/user-attachments/assets/3176e8e0-66b4-42cb-b7b6-a76b8b0b34ea" />
+
 A lightweight controller for deciding when a full-duplex voice assistant should yield the floor.
 
 Natural conversation includes both listener feedback and genuine interruptions. An assistant should continue through brief acknowledgments while responding promptly when the user wants to speak.
